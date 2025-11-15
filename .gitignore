@@ -1,0 +1,9 @@
+# System files
+.DS_Store
+.idea
+.env
+
+# Logs
+*.log
+*.mp4
+*.mp3
